@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+neo4j
+langgraph
+langchain-core
+pydantic
+pytest
