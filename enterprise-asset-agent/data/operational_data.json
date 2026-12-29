@@ -1,4 +1,98 @@
 {
-  "work_orders": [],
-  "maintenance_logs": []
+  "work_orders": [
+    {
+      "work_order_id": "WO-1001",
+      "asset_id": "P-101",
+      "component_id": "CMP-01",
+      "title": "Inspect mechanical seal for minor weeping",
+      "status": "OPEN",
+      "priority": "HIGH",
+      "assigned_role": "maintenance_engineer",
+      "created_date": "2026-12-20",
+      "cost_estimate_usd": 1450.00,
+      "restricted_safety_note": "Requires full LOTO (Lockout/Tagout) and switchover to standby pump P-102 before housing disassembly."
+    },
+    {
+      "work_order_id": "WO-1002",
+      "asset_id": "P-101",
+      "component_id": "CMP-02",
+      "title": "Routine vibration spectrum analysis",
+      "status": "OPEN",
+      "priority": "MEDIUM",
+      "assigned_role": "operator",
+      "created_date": "2026-12-26",
+      "cost_estimate_usd": 300.00,
+      "restricted_safety_note": null
+    },
+    {
+      "work_order_id": "WO-1003",
+      "asset_id": "HX-401",
+      "component_id": "CMP-05",
+      "title": "Differential pressure drop diagnostic across tube bundle",
+      "status": "OPEN",
+      "priority": "CRITICAL",
+      "assigned_role": "maintenance_engineer",
+      "created_date": "2026-12-28",
+      "cost_estimate_usd": 4800.00,
+      "restricted_safety_note": "Potential thermal runaway risk if flow drops below 450 GPM; escalate immediately to Plant Manager."
+    },
+    {
+      "work_order_id": "WO-1004",
+      "asset_id": "V-305",
+      "component_id": "CMP-04",
+      "title": "Recalibrate actuator limit switches",
+      "status": "CLOSED",
+      "priority": "LOW",
+      "assigned_role": "maintenance_engineer",
+      "created_date": "2026-11-15",
+      "cost_estimate_usd": 620.00,
+      "restricted_safety_note": null
+    }
+  ],
+  "maintenance_logs": [
+    {
+      "log_id": "MNT-501",
+      "asset_id": "P-101",
+      "component_id": "CMP-02",
+      "date": "2026-10-12",
+      "action_taken": "Replaced drive-end ball bearing (SKF-6312) and re-aligned shaft coupling.",
+      "performed_by": "R. Sharma (Reliability Tech)",
+      "downtime_hours": 4.5,
+      "cost_usd": 2150.00,
+      "vendor_contract_ref": "VND-FLOWSERVE-2026-88"
+    },
+    {
+      "log_id": "MNT-502",
+      "asset_id": "P-101",
+      "component_id": "CMP-01",
+      "date": "2026-08-04",
+      "action_taken": "Flushed seal chamber and replaced secondary O-rings.",
+      "performed_by": "A. Nair (Mechanical Tech)",
+      "downtime_hours": 2.0,
+      "cost_usd": 890.00,
+      "vendor_contract_ref": "VND-FLOWSERVE-2026-88"
+    },
+    {
+      "log_id": "MNT-503",
+      "asset_id": "M-202",
+      "component_id": "CMP-03",
+      "date": "2026-09-19",
+      "action_taken": "Performed megger insulation resistance test on stator windings; passed at 1.8 GOhms.",
+      "performed_by": "K. Verma (Electrical Eng)",
+      "downtime_hours": 1.5,
+      "cost_usd": 540.00,
+      "vendor_contract_ref": "VND-SIEMENS-2026-14"
+    },
+    {
+      "log_id": "MNT-504",
+      "asset_id": "HX-401",
+      "component_id": "CMP-05",
+      "date": "2026-07-11",
+      "action_taken": "Hydro-blasted tube bundle to clear calcium carbonate scaling.",
+      "performed_by": "External Contractor - Alfa Laval Field Team",
+      "downtime_hours": 14.0,
+      "cost_usd": 9400.00,
+      "vendor_contract_ref": "VND-ALFALAVAL-2026-03"
+    }
+  ]
 }
