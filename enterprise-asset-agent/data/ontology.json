@@ -1,0 +1,31 @@
+{
+  "domain": "Industrial Cooling Water & Plant Asset World Model",
+  "nodes": {
+    "Asset": {
+      "description": "Physical plant equipment such as pumps, motors, valves, and heat exchangers.",
+      "properties": ["id", "name", "type", "status", "criticality", "manufacturer"],
+      "example_ids": ["P-101", "P-102", "M-202", "V-305", "HX-401"]
+    },
+    "Location": {
+      "description": "Physical plant area, building, or process bay.",
+      "properties": ["id", "name", "zone", "floor"],
+      "example_ids": ["LOC-01", "LOC-02"]
+    },
+    "Component": {
+      "description": "Sub-assemblies or spare parts installed inside an Asset.",
+      "properties": ["id", "name", "criticality", "part_number"],
+      "example_ids": ["CMP-01", "CMP-02", "CMP-03", "CMP-04", "CMP-05"]
+    }
+  },
+  "relationships": [
+    "(:Asset)-[:LOCATED_IN]->(:Location)",
+    "(:Asset)-[:HAS_COMPONENT]->(:Component)",
+    "(:Asset)-[:DRIVES]->(:Asset)",
+    "(:Asset)-[:CONNECTED_TO {flow_medium, pipe_id}]->(:Asset)",
+    "(:Asset)-[:BACKUP_FOR]->(:Asset)"
+  ],
+  "rules": [
+    "Always return node IDs (e.g., a.id, l.id, c.id) in RETURN clauses for citation grounding.",
+    "Only generate read-only MATCH / OPTIONAL MATCH / WHERE / RETURN queries."
+  ]
+}
