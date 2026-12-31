@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+neo4j
+langgraph
+langchain-core
+langchain-openai
+langchain-google-genai
+azure-identity
+fastmcp
+pydantic
+python-dotenv
+pytest
