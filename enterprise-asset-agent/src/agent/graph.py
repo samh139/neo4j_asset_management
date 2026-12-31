@@ -65,5 +65,5 @@ async def _demo() -> None:
     print("\n--- PER-AGENT TELEMETRY ---")
     print(json.dumps(result["telemetry"], indent=2))
 
-if __name__ == "__main__":
-    asyncio.run(_demo())
+# if __name__ == "__main__":
+#     asyncio.run(_demo())
